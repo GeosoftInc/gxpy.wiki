@@ -8,7 +8,7 @@ The _geosoft.gxapi_ package exposes the full low-level library of functions avai
 
 ## [geosoft.gxpy](https://geosoftinc.github.io/gxpy/9.3/python/geosoft.gxpy.html)
 
-The _geosoft.gxpy_ package is a set of modules that provide a Pythonic abstraction of key parts of the underlying _geosoft.gxapi_, which hides much of the lower-level complexity. The [coding of the _geosoft.gxpy_ modules](https://github.com/GeosoftInc/gxpy/tree/master/geosoft/gxpy) also provide a good reference for how to work with the low-level _geosoft.gxapi_ modules.
+The _geosoft.gxpy_ package is a set of modules that provide a simpler Pythonic abstraction of key parts of the underlying _geosoft.gxapi_. The [coding of the _geosoft.gxpy_ modules](https://github.com/GeosoftInc/gxpy/tree/master/geosoft/gxpy) also provides a good reference for how to work with the low-level _geosoft.gxapi_ modules.
 
 # Reference
 
