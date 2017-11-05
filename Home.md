@@ -4,7 +4,7 @@ The GX API for Python is provided in two packages:
 
 ## [geosoft.gxapi](https://geosoftinc.github.io/gxpy/9.3/python/geosoft.gxapi.html)
 
-The _geosoft.gxapi_ package exposes the full low-level library of functions available to all languages, including Python.
+The _geosoft.gxapi_ package exposes the full low-level library of functions available to all languages.
 
 ## [geosoft.gxpy](https://geosoftinc.github.io/gxpy/9.3/python/geosoft.gxpy.html)
 
