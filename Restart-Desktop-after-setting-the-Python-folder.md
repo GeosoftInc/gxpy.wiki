@@ -1,4 +1,4 @@
-After identifying and setting the Python folder in Oasis montaj or any Geosoft desktop program yopu must exit and restart the program for the Python folder location to be recognised:
+After identifying and setting the Python folder in Oasis montaj (or any Geosoft desktop program) you must exit and restart the program for the Python folder location to be recognised:
 
 1. Exit the program now.
 2. Restart the program and verify your Python installation.
