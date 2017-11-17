@@ -3,4 +3,6 @@ After identifying and setting the Python folder in Oasis montaj or any Geosoft d
 1. Exit the program now.
 2. Restart the program and verify your Python installation.
 
-> Note that the Python folder must contain the python.exe that will be used by Geosoft.
+***
+
+Note that the Python folder must contain the python.exe that will be used by Geosoft.
