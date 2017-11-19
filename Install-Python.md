@@ -11,7 +11,7 @@ You will see a set of options under *Python/Configure Python...*:
 
 | Menu | Description |
 | ------------- | ----------------------------------------------------------- |
-| *Verify Python* | Verifies your Python installation and reports any problems. |
+| *Verify Python* | Verifies your Python installation and reports any problems. The Python and Geosoft version numbers are reported if successful. |
 | *Install Python* | Instructions for installing Python. |
 | *Locate Python...* | Locate the Python folder, from which Geosoft will run Python. |
 | *Re-start Desktop* | Instructions to restart your desktop application. |
