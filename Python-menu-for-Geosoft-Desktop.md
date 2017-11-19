@@ -6,7 +6,7 @@ A Python menu is available for use with Geosoft Desktop. The menu has an option 
 You will see a set of options under *Python/Configure Python...*:
 
 | Menu | Description |
-| ------------- | ----------------------------------------------------------- |
+| ------------------- | ----------------------------------------------------------- |
 | *Verify Python* | Verifies your Python installation and reports any problems. The Python and Geosoft version numbers are reported if successful. |
 | *Install Python* | Instructions for installing Python. |
 | *Locate Python...* | Locate the Python folder, from which Geosoft will run Python. |
