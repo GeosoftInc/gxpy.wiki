@@ -5,4 +5,4 @@ After identifying and setting the Python folder in Oasis montaj (or any Geosoft 
 
 ***
 
-Note that the Python folder must contain the python.exe that will be used by Geosoft.
+Note that the Python folder must contain the ```python.exe``` program that will be used by Geosoft.
