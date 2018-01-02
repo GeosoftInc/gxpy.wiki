@@ -1,6 +1,6 @@
 A Python menu is available for use with Geosoft Desktop. The menu has an option to run a Python extension script and a set of configuration GXs that support installation and verification from a running Geosoft Desktop application. To install and use the Python menu:
 
-1. Download and run [python_desktop_setup.gx](https://github.com/GeosoftInc/gxpy/raw/master/geosoft/gxdesktop/python_desktop_setup.gx).  This will install menu ```Python.omn``` to your ```user\omn``` folder and the supporting GXs to you ```user\gx``` folder.
+1. Download and run [python_desktop_setup.gx](https://github.com/GeosoftInc/gxpy/raw/master/geosoft/gxdesktop/python_desktop_setup.gx).  This will install menu ```Python.omn``` to your ```user\omn``` folder and the supporting GXs to your ```user\gx``` folder.
 2. Load the ```Python``` menu from the User Menus section of Menu Manager.
 
 You will see a set of options under *Python/Configure Python...*:
