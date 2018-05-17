@@ -20,4 +20,4 @@ The _geosoft.gxpy_ package is a set of modules that provide a simpler Pythonic a
 
 [Geosoft Python Documentation](https://geosoftgxdev.atlassian.net/wiki/spaces/GD/pages/44367874/Python+in+GX+Developer)
 
-[Tests](https://github.com/GeosoftInc/gxpy/tree/master/geosoft/gxpy/tests)
+[Tests](https://github.com/GeosoftInc/gxpy/tree/9.4/geosoft/gxpy/tests)
