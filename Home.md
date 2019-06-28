@@ -12,7 +12,7 @@ The _geosoft.gxpy_ package is a set of modules that provide a simpler Pythonic a
 
 # Reference
 
-[Python Tutorial for GX Developer](https://geosoftgxdev.atlassian.net/wiki/spaces/GXD94/pages/103153671/Python+Tutorial+for+Geosoft+GX+Developer)
+[Python Tutorial for GX Developer](https://geosoftgxdev.atlassian.net/wiki/spaces/GXD96/pages/103153671/Python+Tutorial+for+Geosoft+GX+Developer)
 
 [Jupyter Notebooks](https://github.com/GeosoftInc/gxpy/tree/9.6/examples/jupyter_notebooks/Tutorials)
 
