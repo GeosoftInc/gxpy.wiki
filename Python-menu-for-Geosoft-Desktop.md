@@ -1,3 +1,5 @@
+**NOTE: As of 9.7 Python is shipped with Geosoft Desktop. These steps are no longer necessary.**
+
 A Python menu is available for use with Geosoft Desktop. The menu has an option to run a Python extension script and a set of configuration GXs that support installation and verification from a running Geosoft Desktop application. To install and use the Python menu:
 
 1. Download [python_desktop_setup.gx](https://github.com/GeosoftInc/gxpy/raw/master/geosoft/gxdesktop/python_desktop_setup.gx) and run this GX from Oasis montaj.  This will install menu ```Python.omn``` to your ```user\omn``` folder and the supporting GXs to your ```user\gx``` folder.
