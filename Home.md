@@ -2,17 +2,17 @@
 
 The GX API for Python is provided in two packages:
 
-## [geosoft.gxapi](https://geosoftinc.github.io/gxpy/9.6/python/geosoft.gxapi.html)
+## [geosoft.gxapi](https://geosoftinc.github.io/gxpy/9.8/python/geosoft.gxapi.html)
 
 The _geosoft.gxapi_ package exposes the full low-level library of functions available to all languages.
 
-## [geosoft.gxpy](https://geosoftinc.github.io/gxpy/9.6/python/geosoft.gxpy.html)
+## [geosoft.gxpy](https://geosoftinc.github.io/gxpy/9.8/python/geosoft.gxpy.html)
 
 The _geosoft.gxpy_ package is a set of modules that provide a simpler Pythonic abstraction of key parts of the underlying _geosoft.gxapi_. The [coding of the _geosoft.gxpy_ modules](https://github.com/GeosoftInc/gxpy/tree/master/geosoft/gxpy) also provides a good reference for how to work with the low-level _geosoft.gxapi_ modules.
 
 # Reference
 
-[Original Python Tutorial for GX Developer](https://geosoftgxdev.atlassian.net/wiki/spaces/GXD96/pages/103153671/Python+Tutorial+for+Geosoft+GX+Developer)
+[Original Python Tutorial for GX Developer](https://geosoftgxdev.atlassian.net/wiki/spaces/GXD98/pages/103153671/Python+Tutorial+for+Geosoft+GX+Developer)
 
 [Jupyter Notebooks](https://github.com/GeosoftInc/gxpy/tree/master/examples/jupyter_notebooks/Tutorials)
 
