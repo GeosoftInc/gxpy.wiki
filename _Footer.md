@@ -1,1 +1,1 @@
-_<p align="center">Geosoft GX Developer 9.5</p>_
+_<p align="center">Geosoft GX Developer</p>_
