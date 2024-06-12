@@ -1,0 +1,1 @@
+moved to https://github.com/GeosoftInc/gxpy/wiki/Python-menu-for-Oasis-Montaj
