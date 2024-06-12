@@ -1,4 +1,4 @@
-**NOTE: As of 9.7 Python is shipped with Geosoft Desktop. These steps are no longer necessary.**
+**NOTE: As of 9.7 Python is shipped with Oasis Montaj. These steps are no longer necessary.**
 
 A Python menu is available for use with Geosoft Desktop. The menu has an option to run a Python extension script and a set of configuration GXs that support installation and verification from a running Geosoft Desktop application. To install and use the Python menu:
 
